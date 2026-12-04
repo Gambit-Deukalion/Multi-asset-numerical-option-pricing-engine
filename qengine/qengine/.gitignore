@@ -1,0 +1,9 @@
+build/
+build-cmake/
+*.so
+*.o
+*.a
+__pycache__/
+*.egg-info/
+_skbuild/
+dist/
